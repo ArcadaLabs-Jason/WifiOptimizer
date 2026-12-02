@@ -208,3 +208,7 @@ The built frontend (`dist/index.js`) includes code from these libraries, under t
 - [react-icons](https://github.com/react-icons/react-icons), MIT
 
 The panel also uses [@decky/ui](https://github.com/SteamDeckHomebrew/decky-frontend-lib) (LGPL-2.1), which Decky Loader provides at runtime rather than this bundle, and [tslib](https://github.com/microsoft/tslib) (0BSD) is installed with the build tools, though none of it ends up in the bundle.
+
+---
+
+Made by Jason Crawford, founder of [Arcada Labs](https://arcadalabs.com/?utm_source=github&utm_medium=readme&utm_campaign=wifioptimizer).
